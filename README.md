@@ -37,7 +37,7 @@ StockHfflorist merupakan aplikasi kasir digital berbasis Android yang dirancang 
 <p><strong>Pernyataan Hak Cipta:</strong></p>
 
 <blockquote>
-  Hak Cipta © 2026 oleh Ilham Andreano. Seluruh hak dilindungi undang-undang.
+  Hak Cipta © 2026 oleh Kael. Seluruh hak dilindungi undang-undang.
 </blockquote>
 
 <h3>2. Merek (Trademark)</h3>
